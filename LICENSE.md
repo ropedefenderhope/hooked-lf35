@@ -1,4 +1,4 @@
-
+instant hooked Script is the best hooked Script, featuring no cooldown and infinite resources. Safe and powerful for all your needs.
 
 
 
